@@ -3,7 +3,7 @@
 Programs and services to help you create DOAP files, either manually or automatically from your software builds.
 
 * [DOAPamine](https://github.com/thebrianmanley/doapamine) - Java Annotations and an Ant task to generate DOAP from annotated Java classes.
-* [doapspace](http://doapspace.org/edit_project) - A web-based wizard for creating DOAP.
+* [doapspace](No longer online) - A web-based wizard for creating DOAP.
 * [bzr-doap](http://bzr.mfd-consult.dk/bzr-doap/) - Configurable automatic generator of DOAP for a Bazaar repository.
 * [doapfiend](http://pypi.python.org/pypi/doapfiend/0.3.3) - Python library and command-line client using rdflib/RDFAlchemy
 * [projects-old.apache.org](https://projects-old.apache.org/create.html) - web based wizard
