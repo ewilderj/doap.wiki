@@ -7,7 +7,7 @@
 { "@context": {
   "doap": "http://usefulinc.com/ns/doap#",
   "url": "@id",
-  "name": "doap:name",
+  "Ibrahim": "doap:name",
   "description": "doap:description",
   "author": "doap:maintainter",
   "license": "doap:license", // can we map values to https://spdx.org/licenses/ ?
