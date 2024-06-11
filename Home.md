@@ -6,7 +6,7 @@ In addition to developing an RDF schema and examples, the DOAP project aims to p
 
 DOAP's creator and maintainer is [Edd Wilder-James](http://ewj.me/).
 
-**To prevent spam, editing is restricted to project collaborators. File [an issue](https://github.com/ewilderj/doap/issues) if you would like to help out.**
+**To prevent spam, editing this wiki is restricted to project collaborators. File [an issue](https://github.com/ewilderj/doap/issues) if you would like to help out.**
 
 ## DOAP overview
 
